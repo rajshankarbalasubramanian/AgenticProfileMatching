@@ -1,0 +1,12 @@
+{
+    "id": "resume_mike",
+    "name": "Mike Lee",
+    "title": "Backend Engineer",
+    "years_experience": 6,
+    "skills": ["Python", "Django", "SQL", "AWS"],
+    "projects": [
+      {"name":"Data API","desc":"Built scalable APIs","impact":"reduced latency"}
+    ],
+    "education": "B.Tech Computer Science"
+  }
+  

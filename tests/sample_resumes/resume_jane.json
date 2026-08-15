@@ -1,0 +1,12 @@
+{
+    "id": "resume_jane",
+    "name": "Jane Smith",
+    "title": "Frontend Engineer",
+    "years_experience": 3,
+    "skills": ["React", "JavaScript", "CSS", "HTML"],
+    "projects": [
+      {"name":"Marketing Site","desc":"Built marketing site with React","impact":"increased conversion by 8%"}
+    ],
+    "education": "B.Sc Computer Science"
+  }
+  

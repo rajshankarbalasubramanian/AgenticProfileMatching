@@ -1,0 +1,12 @@
+{
+    "id": "resume_amy",
+    "name": "Amy Patel",
+    "title": "Full Stack Engineer",
+    "years_experience": 4,
+    "skills": ["React", "TypeScript", "SQL", "Docker"],
+    "projects": [
+      {"name":"E-commerce","desc":"Full stack work with React and Node","impact":"improved checkout speed"}
+    ],
+    "education": "M.Tech Computer Science"
+  }
+  

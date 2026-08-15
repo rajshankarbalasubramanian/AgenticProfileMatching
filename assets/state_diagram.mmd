@@ -1,0 +1,10 @@
+flowchart LR
+  START --> ParseJD
+  ParseJD --> ExtractReq
+  ExtractReq --> SearchResumes
+  SearchResumes --> RankCandidates
+  RankCandidates --> GenerateReport
+  GenerateReport --> HumanFeedback
+  HumanFeedback -->|refine requirements| ExtractReq
+  HumanFeedback -->|re-rank| RankCandidates
+  HumanFeedback --> END

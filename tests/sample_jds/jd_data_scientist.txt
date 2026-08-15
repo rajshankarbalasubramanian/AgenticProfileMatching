@@ -1,0 +1,5 @@
+Data Scientist
+Required: 2+ years experience in ML and Python
+Required: Strong SQL skills
+Preferred: Experience with Spark and AWS
+Responsibilities: Build models, analyze data, productionize pipelines.

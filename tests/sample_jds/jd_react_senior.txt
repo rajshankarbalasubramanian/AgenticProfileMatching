@@ -1,0 +1,5 @@
+Senior Frontend Engineer
+Required: 3+ years experience with React
+Required: Strong TypeScript skills
+Preferred: Experience with AWS and Docker
+Responsibilities: Build scalable UI components, collaborate with backend teams, own feature delivery.

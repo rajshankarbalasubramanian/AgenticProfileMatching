@@ -1,0 +1,12 @@
+{
+    "id": "resume_john",
+    "name": "John Doe",
+    "title": "Senior Frontend Engineer",
+    "years_experience": 5,
+    "skills": ["React", "TypeScript", "Node", "AWS", "Docker"],
+    "projects": [
+      {"name":"Dashboard Revamp","desc":"Built a dashboard using React and TypeScript","impact":"reduced load time by 30%"}
+    ],
+    "education": "B.Tech Computer Science"
+  }
+  
